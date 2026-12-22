@@ -397,7 +397,7 @@ quotes = [
   "If elected, Zippy pledges to each and every Americana 55-year-old houseboy...",
   "If I am elected no one will ever have to do their laundry again!",
   "If I am elected, the concrete barriers around the WHITE HOUSE will be replaced by tasteful foam replicas of ANN MARGARET!",
-  ".. If I cover this entire WALL with MAZOLA, wdo I have to give my AGENT ten per cent??",
+  ".. If I cover this entire WALL with MAZOLA, do I have to give my AGENT ten per cent??",
   "If I felt any more SOPHISTICATED I would DIE of EMBARRASSMENT!",
   "If I had a Q-TIP, I could prevent th' collapse of NEGOTIATIONS!!",
   ".. If I had heart failure right now, I couldn't be a more fortunate man!!",
